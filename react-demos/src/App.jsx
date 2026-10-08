@@ -10,8 +10,10 @@
 // import Add from "./components/Add";
 
 // const App = () => {
-//   // return <Greet />
-//   return <Add />;
+//   return (
+//   <Greet />,
+//   <Add />
+//   )
 // };
 // export default App;
 

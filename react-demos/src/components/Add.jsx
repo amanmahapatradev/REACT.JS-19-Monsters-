@@ -6,4 +6,4 @@ const Add = () => {
   return <div>Smething Cool</div>;
 }
 
-export default Add;
+export default Add
