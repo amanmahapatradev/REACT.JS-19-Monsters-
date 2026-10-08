@@ -192,30 +192,181 @@
 // export default App
 
 // props ####################################################
+// import React from 'react'
+
+// const App = () => {
+//   return (
+    
+//     <User 
+//     img= "/GhostComando.jpeg"
+//     name="Ghost comando " 
+//     age={18} 
+//     isMarried={false} 
+//     hobbies={['Coding', 'Reading', 'hacking']} 
+//     />
+
+//   )}
+
+// const User = (props) =>{
+//   return <section>
+
+//     <img src={props.img} alt={props.name} width={200} />
+//     <h1>Name: {props.name}</h1>
+//     <h2>Age: {props.age}</h2>
+//     <h3>Married: {props.isMarried}</h3>
+//     <h3>Hobbies: {props.hobbies}</h3>
+
+//   </section>
+// }
+
+// export default App
+
+// chutcut for props or Prop destructuring $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ 
+
+// import React from 'react'
+
+// const App = () => {
+//   return (
+    
+//     <User 
+//     img= "/GhostComando.jpeg"
+//     name="Ghost comando " 
+//     age={18} 
+//     isMarried={false} 
+//     hobbies={['Coding', 'Reading', 'hacking']} 
+//     />
+
+//   )}
+
+// const User = ({img, name, age, isMarried, hobbies}) =>{
+//   return <section>
+
+//     <img src={img} alt={name} width={200} />
+//     <h1>Name: {name}</h1>
+//     <h2>Age: {age}</h2>
+//     <h3>Married: {isMarried}</h3>
+//     <h3>Hobbies: {hobbies}</h3>
+
+//   </section>
+// }
+
+// export default App
+
+// Props & Product using in React components #######################################
+
+// import React from 'react'
+// import Person from './components/Person'
+// import Product from './components/Product'
+
+// const App = () => {
+//   return (
+
+//     <div>
+
+//       <Person name='Aman' age={21} />
+//       <Product name='iPhone' price={3000} />
+
+//     </div>
+//   )
+// }
+
+// export default App
+
+//  Cards #########################################
+// import React from 'react'
+// import Card from "./components/Card";
+
+// const App = () => {
+//   return (
+//     <div>
+//         <Card>
+//             <h1>My Card</h1>
+//             <h1> This is some content for card 1</h1>
+//         </Card>
+//         <Card>
+//             <h1>My Card</h1>
+//             <h1> This is some content for card 2</h1>
+//         </Card>
+//         <Card>
+//             <h1>My Card</h1>
+//             <h1> This is some content for card 3</h1>
+//         </Card>
+//     </div>
+//   )
+// }
+
+// export default App
+
+// valid and inValid passwards (1) ##################################
+
+// import React from 'react'
+
+// const ValidPassword = () => <h1>Valid Password</h1>
+// const InvalidPassword = () => <h1>Invalid Password</h1>
+
+// const Password = ({isValid}) =>{
+//   // if (isValid){
+//   //   return <ValidPassword />
+//   // }
+//   // return <InvalidPassword />
+
+//   return isValid ? <ValidPassword /> : <InvalidPassword />;
+
+// }
+
+// const App = () => {
+//   return (
+//     <section>
+//       <Password isValid={false} />
+//     </section>
+//   )
+// }
+
+// export default App
+
+// valid and inValid passwards (2) ##################################
+
+// import React from 'react'
+
+// const Cart = () => {
+//   const items = ["Wireless Earbuds","Power Bank","New SSD","Hoddie"]
+
+//   return (
+//     <div>
+//       <h1>Cart 🛒</h1>
+//       {items.length > 0 && <h2>You have {items.length} items in the Cart </h2>} 
+
+//       <ul>
+//         <h4>Poducts</h4>
+
+//         {items.map((item)=>(
+//           <li key={Math.random()}>{item}</li>
+//         ))}
+//       </ul>
+
+//     </div>
+//   )
+// }
+
+// const App = () => {
+//   return (
+//     <Cart />
+//   )
+// }
+
+// export default App
+
+//  Weather Forcast ##############################
+
 import React from 'react'
+import Weather from './components/Weather'
 
 const App = () => {
   return (
-    
-    <User 
-    img= "react-demos/src/components/img"
-    name="Ghost comando " 
-    age={18} 
-    isMarried={false} 
-    hobbies={['Coding', 'Reading', 'hacking']} 
-    />
-
-  )}
-
-const User = (props) =>{
-  return <section>
-    <img src={props.img} alt={props.name} width={200} />
-    <h1>Name: {props.name}</h1>
-    <h2>Age: {props.age}</h2>
-    <h3>Married: {props.isMarried}</h3>
-    <h3>Hobbies: {props.hobbies}</h3>
-
-  </section>
+    <div>
+      <Weather />
+    </div>
+  )
 }
 
 export default App
