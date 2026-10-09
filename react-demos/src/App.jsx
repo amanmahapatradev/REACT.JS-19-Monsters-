@@ -356,17 +356,42 @@
 
 // export default App
 
-//  Weather Forcast ##############################
+//  Weather Forcast & UserStatus & Greeting ##############################
 
-import React from 'react'
-import Weather from './components/Weather'
+// import React from 'react'
+// import Weather from './components/Weather'
+// import UserStatus from './components/UserStatus'
+// import Greeting from './components/Greeting'
 
-const App = () => {
-  return (
-    <div>
-      <Weather />
-    </div>
-  )
-}
+// const App = () => {
+//   return (
+//     <div>
+//       <Weather />
+//       <UserStatus loggedIn={true} isAdmin={false} />
+//       <Greeting timeofDay = "morning" />
+//     </div>
+//   )
+// }
 
-export default App
+// export default App
+
+// Styling by using CSS #########################################
+// (For icons)--> React Icons 
+
+// import React from 'react'
+// import { FaOpencart } from "react-icons/fa";
+// import "./index.css"
+
+// const App = () => {
+//   return(
+//     <section>
+//       <FaOpencart />
+//     </section>
+//   )
+// }
+
+// export default App
+
+// challenge - 7 (Styling)************************************************
+
+
