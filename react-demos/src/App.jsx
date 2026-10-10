@@ -113,7 +113,7 @@
 
 //       <Greet />
 //       <Productinfo />
-      
+
 //     </div>
 //   )
 // }
@@ -196,7 +196,7 @@
 
 // const App = () => {
 //   return (
-    
+
 //     <User 
 //     img= "/GhostComando.jpeg"
 //     name="Ghost comando " 
@@ -227,7 +227,7 @@
 
 // const App = () => {
 //   return (
-    
+
 //     <User 
 //     img= "/GhostComando.jpeg"
 //     name="Ghost comando " 
@@ -473,42 +473,120 @@
 
 // destructuring of useState ##################################### 
 
+// import React, { useTransition } from 'react'
+// import { useState } from 'react'
+
+// const App = () => {
+//     const [count, setCount] = useState(0); 
+//     const increment = () => setCount(count + 1)
+//     const decrement = () => setCount(count - 1)
+
+//     const [friends, setFriends] =useState(['Alex','Jhon']);
+//     const addOneFriend = () => setFriends([...friends, " Ayush "])
+//     const removeFriend = () => setFriends(friends.filter((f) => f === 'Alex'))
+
+//     const updateOneFriend = () => {
+//         setFriends(friends.map((f) => (f === 'Alex' ? 'Alex Switch' : f)))
+//     }
+
+//     const [movie, setMovie]= useState({
+//       title: "TheExpendable 3",
+//       rating: 7,
+//     });
+
+//     const handleClick = () => {setMovie({...movie, rating: 9})}
+
+//     // const handleClick = () => {
+//     //   const copyMovie = {
+//     //     ...movie,
+//     //     rating: 9 
+//     //   } 
+//     //   setMovie(copyMovie)
+//     // }
+
+//   return (
+//     <section>
+//         <h1>{count}</h1>
+//         <button onClick={increment}>+</button>
+//         <button onClick={decrement}>-</button>
+
+//         {friends.map((f) => (
+//         <li key={Math.random()} >{f}</li>
+//         ))}
+
+//         <button onClick= {addOneFriend}>Add new Friend</button>
+//         <button onClick= {removeFriend}>Remove one Friend</button>
+//         <button onClick= {updateOneFriend}>Update one friends</button>
+
+//         <h1>Title: {movie.title}</h1>
+//         <p>Rating: {movie.rating}</p>
+//         <button onClick={handleClick}>Change Rating</button>
+//     </section>
+//   )
+// }
+
+// export default App
+
+// List of Arry in the case of Object for useSate ############################
+
+// import React, { useState } from 'react'
+
+// const App = () => {
+//   const [movies, setmovies] = useState([
+//     { id: 1, title: "The Lion King", rating: 8.6 },
+//     { id: 2, title: "The Expendables 3", rating: 7 },
+//     { id: 3, title: "The Dark Knight", rating: 9.0 },
+//     { id: 4, title: "The Avengers", rating: 9.2 }
+//   ]);
+
+//   const handleClick = () => {
+//     setmovies(movies.map((m) => (m.id === 1 ? {...m, title: "Lion King: Reimagined" } : m)))
+//   }
+
+//   return (
+//     <div>
+//       {movies.map(m => (
+//         <li key={Math.random()}>{m.title}</li>
+//       ))}
+
+//       <button onClick={handleClick}>Change Name</button>
+//     </div>
+//   )
+// }
+
+// export default App
+
+// count and counter for ComponentOne.jsx & ComponentTwo.jsx (useState)##########################
+
+// import React from 'react'
+// import {useState} from "react"
+// import ComponentOne from './components/Componentone';
+// import ComponentTwo from './components/ComponentTwo';
+
+// const App = () => {
+//   const [count , setCount] = useState(0);
+
+//   return (
+//     <section>
+//       <ComponentOne count={count} onClickHandler={() => setCount(count + 1)} />
+//       <ComponentTwo count={count} onClickHandler={() => setCount(count + 1)}  />
+//     </section>
+//   )
+// }
+
+// export default App
+
+//  for ExampleOne (useState) ################################
+
 import React from 'react'
-import { useState } from 'react'
+import ExampleOne from './components/ExampleOne'
 
 const App = () => {
-    const [count, setCount] = useState(0); 
-    const increment = () => setCount(count + 1)
-    const decrement = () => setCount(count - 1)
-    
-    const [friends, setFriends] =useState(['Alex','Jhon']);
-    const addOneFriend = () => setFriends([...friends, " Ayush "])
-    const removeFriend = () => setFriends(friends.filter((f) => f === 'Alex'))
-    
-    const updateOneFriend = () => {
-        setFriends(friends.map((f) => (f === 'Alex' ? 'Alex Switch' : f)))
-    }
-
   return (
-    <section>
-        <h1>{count}</h1>
-        <button onClick={increment}>+</button>
-        <button onClick={decrement}>-</button>
-        
-        {friends.map((f) => (
-        <li key={Math.random()} >{f}</li>
-        ))}
-        
-        <button onClick= {addOneFriend}>Add new Friend</button>
-        <button onClick= {removeFriend}>Remove one Friend</button>
-        <button onClick= {updateOneFriend}>Update one friends</button>
-        
-    </section>
+    <div>
+      <ExampleOne />
+    </div>
   )
 }
 
 export default App
-
-
-
-
