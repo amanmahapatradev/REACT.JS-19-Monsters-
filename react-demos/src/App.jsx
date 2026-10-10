@@ -392,6 +392,123 @@
 
 // export default App
 
-// challenge - 7 (Styling)************************************************
+// challenge - 7 (Style Cards)************************************************
+
+// import React from 'react'
+// import StyleCard from './components/StyleCard'
+// import ProfileCard from './components/ProfileCard'
+// import IconComponents from './components/IconComponents' 
+
+// const App = () => {
+//   return (
+//     <div>
+//       <StyleCard />
+//       <ProfileCard />
+//       <IconComponents />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// Button #############################################
+
+// import React from 'react'
+// const Button = () =>{
+//     const handleClick = () =>console.log(Math.random(Math.random()*10))
+//     return <button onClick={handleClick}>
+//         Click
+//     </button>
+// }
+
+// const Copy = () => {
+//     const copyHandler = () => {
+//         console.log("Stop stearling my content")
+//     }
+//     return (
+//         <p onCopy={copyHandler}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem est quaerat facilis, repellendus tenetur voluptatibus atque id aliquam. Repellendus perspiciatis nisi quo repudiandae a ea quidem distinctio ipsa ex deleniti.</p>
+//     )
+// }
+
+// const Move = () => {
+//     function moveHendler(){
+//         alert('Mouse move event fired')
+//         console.log('Mouse move event fired')
+//     }
+//     return (
+//         <p onMouseMove={moveHendler}>
+//             Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae quo fugiat, quas eos mollitia eligendi iste soluta voluptatibus officia ullam, odio nisi molestiae! Atque, eligendi ut ex pariatur explicabo cupiditate.
+//         </p>
+//     )
+// }
+
+// const App = () => {
+//   return (
+//     <section>
+//         {/* <Button /> */}
+//         {/* <Copy /> */}
+//         <Move />
+//     </section>
+//   )
+// }
+
+// export default App
+
+// useState ######################################
+
+// import React from 'react'
+// import { useState } from 'react'
+
+// const App = () => {
+//     const counter = useState("Aman webdev");
+//     console.log(counter)
+//   return (
+//     <section>
+
+//     </section>
+//   )
+// }
+
+// export default App
+
+// destructuring of useState ##################################### 
+
+import React from 'react'
+import { useState } from 'react'
+
+const App = () => {
+    const [count, setCount] = useState(0); 
+    const increment = () => setCount(count + 1)
+    const decrement = () => setCount(count - 1)
+    
+    const [friends, setFriends] =useState(['Alex','Jhon']);
+    const addOneFriend = () => setFriends([...friends, " Ayush "])
+    const removeFriend = () => setFriends(friends.filter((f) => f === 'Alex'))
+    
+    const updateOneFriend = () => {
+        setFriends(friends.map((f) => (f === 'Alex' ? 'Alex Switch' : f)))
+    }
+
+  return (
+    <section>
+        <h1>{count}</h1>
+        <button onClick={increment}>+</button>
+        <button onClick={decrement}>-</button>
+        
+        {friends.map((f) => (
+        <li key={Math.random()} >{f}</li>
+        ))}
+        
+        <button onClick= {addOneFriend}>Add new Friend</button>
+        <button onClick= {removeFriend}>Remove one Friend</button>
+        <button onClick= {updateOneFriend}>Update one friends</button>
+        
+    </section>
+  )
+}
+
+export default App
+
+
 
 
