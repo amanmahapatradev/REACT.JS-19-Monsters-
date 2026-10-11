@@ -597,19 +597,138 @@
 
 // challenge - 8 (useState)************************************************
 
-import React from 'react'
-import Counter from './components/Counter(8)'
-import TodoList from './components/TodoList(8)'
-import Profile from './components/Profile(8)'
-import ShoppingList from './components/ShoppingList(8)'
+// import React from 'react'
+// import Counter from './components/Counter(8)'
+// import TodoList from './components/TodoList(8)'
+// import Profile from './components/Profile(8)'
+// import ShoppingList from './components/ShoppingList(8)'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <Counter />
+//       <TodoList />
+//       <Profile />
+//       <ShoppingList />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// For Copyinput & Popup Content (useState) ########################################
+
+// import React from 'react'
+// import Copyinput from './components/Copyinput'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <Copyinput /> 
+//     </div>
+//   )
+// }
+
+// export default App
+
+//  For Switcher (useState) ########################################
+
+// import React from 'react'
+// import Switcher from './components/Switcher'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <Switcher />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// We setup useEffect hook to run some code WHEN
+// 👉 Component renders for the (First Time)
+// 👉 & WHETHER it re-renders
+// 👉 & some data in our component changed.
+
+// import React, { useState , useEffect } from 'react'
+
+// const App = () => {
+//   const [value , setValue] = useState(0)
+//   const [something , setSomething] = useState(0)
+
+//   if (value > 0){
+//     useEffect(() => {
+//       console.log('call useEffect')
+//       document.title = `Increment ${value}`
+//     }, [value])
+//   }
+
+
+//   return (
+//     <div>
+//       <h2>{value}</h2>
+//       <button onClick={() => setValue(value + 1)} style={{color:"black"}}>Click Me</button>
+//       <button onClick={() => setSomething(value + 1)} style={{color:"black"}} >Increment by something</button>
+//     </div> 
+//   )
+// }
+
+// export default App
+
+// Fetching datta using useEffect *************************************************** 
+
+import React, { useState, useEffect } from 'react'
 
 const App = () => {
+  const [data1, setData1] = useState([])
+  const [data2, setData2] = useState([])
+
+  useEffect(() => {
+    async function getData(){
+      const response1 = await fetch('https://jsonplaceholder.typicode.com/posts')
+      const posts = await response1.json()
+      const response2 = await fetch('https://jsonplaceholder.typicode.com/todos')
+      const todos = await response2.json()
+
+      if (posts && posts.length) setData1(posts);
+      if (todos && todos.length) setData2(todos);
+    }
+    getData();
+    
+  }, [])
+
   return (
-    <div>
-      <Counter />
-      <TodoList />
-      <Profile />
-      <ShoppingList />
+    <div style={{ maxHeight: "80vh", overflowY: "auto", padding: "1rem" }}>
+      <ul>
+        {data1.map((post) => (
+          <section>
+            <li>{post.title}</li>
+            <li>{post.body}</li>
+          </section>
+        ))}
+      </ul>
+      <ul>
+        {data2.map((todo) => (
+          <section key={todo.id}>
+            <li>{todo.title}</li>
+            <li>{todo.body}</li> 
+          </section>
+        ))}
+      </ul>
+      {/* <h2>Posts</h2>
+      <ul>
+        {data1.map((item) => (
+          <li key={item.id}>{item.title}</li>
+        ))}
+      </ul>
+
+      <h2>Todos</h2>
+      <ul>
+        {data2.map((item) => (
+          <li key={item.id}>{item.title}</li>
+        ))}
+      </ul> */}
     </div>
   )
 }
