@@ -600,12 +600,16 @@
 import React from 'react'
 import Counter from './components/Counter(8)'
 import TodoList from './components/TodoList(8)'
+import Profile from './components/Profile(8)'
+import ShoppingList from './components/ShoppingList(8)'
 
 const App = () => {
   return (
     <div>
       <Counter />
       <TodoList />
+      <Profile />
+      <ShoppingList />
     </div>
   )
 }
