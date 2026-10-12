@@ -678,57 +678,158 @@
 
 // Fetching datta using useEffect *************************************************** 
 
-import React, { useState, useEffect } from 'react'
+// import React, { useState, useEffect } from 'react'
+
+// const App = () => {
+//   const [data1, setData1] = useState([])
+//   const [data2, setData2] = useState([])
+
+//   useEffect(() => {
+//     async function getData(){
+//       const response1 = await fetch('https://jsonplaceholder.typicode.com/posts')
+//       const posts = await response1.json()
+//       const response2 = await fetch('https://jsonplaceholder.typicode.com/todos')
+//       const todos = await response2.json()
+
+//       if (posts && posts.length) setData1(posts);
+//       if (todos && todos.length) setData2(todos);
+//     }
+//     getData();
+    
+//   }, [])
+
+//   return (
+//     <div style={{ maxHeight: "80vh", overflowY: "auto", padding: "1rem" }}>
+//       <ul>
+//         {data1.map((post) => (
+//           <section>
+//             <li>{post.title}</li>
+//             <li>{post.body}</li>
+//           </section>
+//         ))}
+//       </ul>
+//       <ul>
+//         {data2.map((todo) => (
+//           <section key={todo.id}>
+//             <li>{todo.title}</li>
+//             <li>{todo.body}</li> 
+//           </section>
+//         ))}
+//       </ul>
+//       {/* <h2>Posts</h2>
+//       <ul>
+//         {data1.map((item) => (
+//           <li key={item.id}>{item.title}</li>
+//         ))}
+//       </ul>
+
+//       <h2>Todos</h2>
+//       <ul>
+//         {data2.map((item) => (
+//           <li key={item.id}>{item.title}</li>
+//         ))}
+//       </ul> */}
+//     </div>
+//   )
+// }
+
+// export default App
+
+//  Basic use of useState (BasicEffecct,CounterEffect,FetchDataEffect) ******************************************************************** 
+
+// import React from 'react'
+// import BasicEffect from './components/BasicEffect'
+// import CounterEffect from './components/CounterEffect'
+// import FetchDataEffect from './components/FetchDataEffect'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <BasicEffect />
+//       <CounterEffect />
+//       <FetchDataEffect />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// Use of CreateContext by Context API (ComponentA,B & C)*******************************  
+
+// import React,{ createContext } from 'react'
+// import ComponentA from './components/ComponentA'
+
+// export const Data = createContext()
+// export const Data1 = createContext()
+
+// const App = () => {
+//   const name = "Aman"
+//   const age = 18
+//   return (
+//     <div>
+//       <Data.Provider value={name}>
+//         <Data1.Provider value={age}>
+//           <ComponentA />
+//         </Data1.Provider>
+//       </Data.Provider>
+//     </div>
+//   )
+// }
+
+// export default App
+
+//  Challenge - 9 (useContext) ****************************************************************** 
+
+// import React from 'react'
+// import { UserProvider } from './components/UserContext(9)'
+// import UserProfile from './components/UserProfile(9)'
+// import UpdateUser from './components/UpdateUser(9)'
+
+// const App = () => {
+//   return (
+//     <UserProvider>
+//       <UserProfile /> 
+//       <UpdateUser />
+//     </UserProvider>
+//   )
+// }
+
+// export default App
+
+// UseReducer Hook  #######################################################
+
+import React,{useReducer} from 'react'
+
+const initialState = { count: 0 }
+const reducer = (state, action) => {
+  switch(action.type){
+
+    case "increment":
+      return {...state, count: state.count + 1}
+      break;
+
+    case "decrement":
+      return {...state, count: state.count - 1}
+      break;
+    
+    case "reset":
+      return {...state, count: 0}
+      break;
+
+    default:
+      return state
+  }
+}
 
 const App = () => {
-  const [data1, setData1] = useState([])
-  const [data2, setData2] = useState([])
-
-  useEffect(() => {
-    async function getData(){
-      const response1 = await fetch('https://jsonplaceholder.typicode.com/posts')
-      const posts = await response1.json()
-      const response2 = await fetch('https://jsonplaceholder.typicode.com/todos')
-      const todos = await response2.json()
-
-      if (posts && posts.length) setData1(posts);
-      if (todos && todos.length) setData2(todos);
-    }
-    getData();
-    
-  }, [])
-
+  const [state, dispatch] = useReducer(reducer, initialState)
   return (
-    <div style={{ maxHeight: "80vh", overflowY: "auto", padding: "1rem" }}>
-      <ul>
-        {data1.map((post) => (
-          <section>
-            <li>{post.title}</li>
-            <li>{post.body}</li>
-          </section>
-        ))}
-      </ul>
-      <ul>
-        {data2.map((todo) => (
-          <section key={todo.id}>
-            <li>{todo.title}</li>
-            <li>{todo.body}</li> 
-          </section>
-        ))}
-      </ul>
-      {/* <h2>Posts</h2>
-      <ul>
-        {data1.map((item) => (
-          <li key={item.id}>{item.title}</li>
-        ))}
-      </ul>
+    <div>
+      <button onClick={() => dispatch({type: "increment"})} style={{color:"black"}}>+</button>
+      <button onClick={() => dispatch({type: "decrement"})} style={{color:"black"}}>-</button>
+      <button onClick={() => dispatch({type: "reset"})} style={{color:"black"}}>Reset</button>
+      <h2 style={{color:"black"}}>Count: {state.count}</h2>
 
-      <h2>Todos</h2>
-      <ul>
-        {data2.map((item) => (
-          <li key={item.id}>{item.title}</li>
-        ))}
-      </ul> */}
     </div>
   )
 }
