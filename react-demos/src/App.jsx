@@ -798,38 +798,118 @@
 
 // UseReducer Hook  #######################################################
 
-import React,{useReducer} from 'react'
+// import React,{useReducer} from 'react'
 
-const initialState = { count: 0 }
-const reducer = (state, action) => {
-  switch(action.type){
+// const initialState = { count: 0 }
+// const reducer = (state, action) => {
+//   switch(action.type){
 
-    case "increment":
-      return {...state, count: state.count + 1}
-      break;
+//     case "increment":
+//       return {...state, count: state.count + 1}
+//       break;
 
-    case "decrement":
-      return {...state, count: state.count - 1}
-      break;
+//     case "decrement":
+//       return {...state, count: state.count - 1}
+//       break;
     
-    case "reset":
-      return {...state, count: 0}
-      break;
+//     case "reset":
+//       return {...state, count: 0}
+//       break;
 
-    default:
-      return state
-  }
-}
+//     default:
+//       return state
+//   }
+// }
+
+// const App = () => {
+//   const [state, dispatch] = useReducer(reducer, initialState)
+//   return (
+//     <div>
+//       <button onClick={() => dispatch({type: "increment"})} style={{color:"black"}}>+</button>
+//       <button onClick={() => dispatch({type: "decrement"})} style={{color:"black"}}>-</button>
+//       <button onClick={() => dispatch({type: "reset"})} style={{color:"black"}}>Reset</button>
+//       <h2 style={{color:"black"}}>Count: {state.count}</h2>
+
+//     </div>
+//   )
+// }
+
+// export default App
+
+// CounterReducer.js and Counter.jsx useReducer (increment By amount) ************************************************************ 
+
+// import React from 'react'
+// import Counter from './components/Counter'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <Counter />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// useRef() **************************************************** 
+
+// import React,{ useRef } from 'react'
+
+// const App = () => {
+//   const inputElement = useRef(null)
+
+//   const focusInput = () => {
+//     inputElement.current.focus()
+//     inputElement.current.value = "Aman"
+//     inputElement.current.style.color = "red"
+//   }
+
+//   return (
+//     <div>
+//       <input type="text" ref={inputElement} />
+//       <button onClick={() => focusInput()} style={{color: "black"}}>Focus and Write Aman</button>
+//     </div>
+//   )
+// }
+
+// export default App
+
+// challenge-10 (useRef) , Timer.jsx & FocusInput.jsx ######################################################
+
+// import React from 'react'
+// import FocusInput from './components/FocusInput'
+// import Timer from "./components/Timer"
+
+// const App = () => {
+//   return (
+//     <div>
+//       <FocusInput />
+//       <Timer />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// Custom Hooks ##########################################################################
+
+import React, { useEffect,useState } from 'react'
 
 const App = () => {
-  const [state, dispatch] = useReducer(reducer, initialState)
+  const [data, setData] = useState(null)
+
+  useEffect(() => {
+    fetch('https://jsonplaceholder.typicode.com/todos')
+    .then((res) => res.json())
+    .then((data) => setData(data))
+    .catch((err) => console.log(err))
+  },[])
+
   return (
     <div>
-      <button onClick={() => dispatch({type: "increment"})} style={{color:"black"}}>+</button>
-      <button onClick={() => dispatch({type: "decrement"})} style={{color:"black"}}>-</button>
-      <button onClick={() => dispatch({type: "reset"})} style={{color:"black"}}>Reset</button>
-      <h2 style={{color:"black"}}>Count: {state.count}</h2>
-
+      {data && data.map((item) => {
+        return <p key={item.id} style={{color:"black"}}>{item.title}</p>
+      })}
     </div>
   )
 }
