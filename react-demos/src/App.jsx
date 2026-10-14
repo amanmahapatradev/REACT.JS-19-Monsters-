@@ -891,26 +891,59 @@
 
 // export default App
 
-// Custom Hooks ##########################################################################
+// Custom Hooks (useFetch.jsx)##########################################################################
 
-import React, { useEffect,useState } from 'react'
+// import React, { useEffect,useState } from 'react'
+// import useFetch from './components/useFetch'
+
+// const App = () => {
+//   const [data] = useFetch("https://jsonplaceholder.typicode.com/todos")
+//   // const [data, setData] = useState(null)
+
+//   // useEffect(() => {
+//   //   fetch('https://jsonplaceholder.typicode.com/todos')
+//   //   .then((res) => res.json())
+//   //   .then((data) => setData(data))
+//   //   .catch((err) => console.log(err))
+//   // },[])
+
+//   return (
+//     <div>
+//       {data && data.map((item) => {
+//         return <p key={item.id} style={{color:"black"}}>{item.title}</p>
+//       })}
+//     </div>
+//   )
+// }
+
+// export default App
+
+// useId() (UniqueId.jsx) ########################################################################################## 
+
+// import React from 'react'
+// import UniqueId from './components/UniqueId'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <UniqueId />
+//       <p>
+//         Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae sint, cupiditate labore earum molestias quidem asperiores explicabo perspiciatis rem hic, nulla aspernatur quaerat consequatur culpa doloribus cumque reiciendis illum omnis?
+//       </p>
+//     </div>
+//   )
+// }
+
+// export default App
+
+// PROJECT-1 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+import React from 'react'
+import Counter from './components/PROJECT-1/Counter'
 
 const App = () => {
-  const [data, setData] = useState(null)
-
-  useEffect(() => {
-    fetch('https://jsonplaceholder.typicode.com/todos')
-    .then((res) => res.json())
-    .then((data) => setData(data))
-    .catch((err) => console.log(err))
-  },[])
-
   return (
-    <div>
-      {data && data.map((item) => {
-        return <p key={item.id} style={{color:"black"}}>{item.title}</p>
-      })}
-    </div>
+    <Counter />
   )
 }
 
