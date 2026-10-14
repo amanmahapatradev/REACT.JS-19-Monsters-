@@ -939,12 +939,19 @@
 // PROJECT-1 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 import React from 'react'
-import Counter from './components/PROJECT-1/Counter'
+import Counter from './components/PROJECT/Counter'
+import Todo from './components/PROJECT/Todo'
+import Meals from './components/PROJECT/Meals'
 
 const App = () => {
   return (
-    <Counter />
+    <div>
+      {/* <Counter /> */}
+      {/* <Todo /> */}
+      <Meals />
+    </div>
   )
 }
 
 export default App
+
