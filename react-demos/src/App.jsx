@@ -939,15 +939,15 @@
 // PROJECT-1 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 import React from 'react'
-import Counter from './components/PROJECT/Counter'
-import Todo from './components/PROJECT/Todo'
-import Meals from './components/PROJECT/Meals'
-import Calculator from './components/PROJECT/Calculator'
-import ToggleBackgroundColor from './components/PROJECT/ToggleBackgroundColor'
-import HiddenSearchBar from './components/PROJECT/HiddenSearchBar'
-import Testimonials from './components/PROJECT/Testimonials'
-import {accordianData} from './utils/content'
-import Accordion from './components/PROJECT/Accordion'
+// import Counter from './components/PROJECT/Counter'
+// import Todo from './components/PROJECT/Todo'
+// import Meals from './components/PROJECT/Meals'
+// import Calculator from './components/PROJECT/Calculator'
+// import ToggleBackgroundColor from './components/PROJECT/ToggleBackgroundColor'
+// import HiddenSearchBar from './components/PROJECT/HiddenSearchBar'
+// import Testimonials from './components/PROJECT/Testimonials'
+// import {accordianData} from './utils/content'
+// import Accordion from './components/PROJECT/Accordion'
 import Form from './components/PROJECT/Form'
 
 const App = () => {
