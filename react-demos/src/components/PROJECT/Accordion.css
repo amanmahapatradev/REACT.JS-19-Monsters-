@@ -1,0 +1,188 @@
+/* Universal Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure entire page is perfectly centered horizontally & vertically */
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* App root container centered */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App wrapper div centered */
+#root > div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+#popup-content {
+  display: none;
+}
+
+/* Accordion Container centered in the middle of the screen */
+.accordian,
+.accordion {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+/* Accordion Card */
+.accordian > section,
+.accordian > div,
+.accordion-card,
+.accordion-item {
+  width: 100%;
+  background: linear-gradient(145deg, #181818, #222222);
+  color: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #333333;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+}
+
+/* Left accent bar */
+.accordian > section::before,
+.accordian > div::before,
+.accordion-card::before,
+.accordion-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: darkorchid;
+  opacity: 0.7;
+  transition: width 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover effects on card */
+.accordian > section:hover,
+.accordian > div:hover,
+.accordion-card:hover,
+.accordion-item:hover {
+  border-color: darkorchid;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(153, 50, 204, 0.25);
+  background: linear-gradient(145deg, #202020, #282828);
+}
+
+.accordian > section:hover::before,
+.accordian > div:hover::before,
+.accordion-card:hover::before,
+.accordion-item:hover::before {
+  width: 6px;
+  opacity: 1;
+}
+
+/* Header: Question on the left, icon separated by distance on the right */
+.accordion-header,
+.accordion-title,
+.header,
+.card-title,
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 22px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  width: 100%;
+}
+
+/* Question title takes up available space */
+.header > div,
+.accordion-header > div,
+.accordion-title > div {
+  flex: 1;
+}
+
+/* Plus/Minus (+ & -) icon with spacing, distinct background, and centering */
+.icon,
+.card-icon {
+  margin: 0;
+  margin-left: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ba55d3;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(186, 85, 211, 0.15);
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.header:hover .icon {
+  background-color: rgba(186, 85, 211, 0.3);
+  transform: scale(1.08);
+}
+
+/* Expandable content area */
+.content,
+.accordion-content {
+  width: 100%;
+}
+
+.card-info {
+  padding: 0 22px 18px 22px;
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.6;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

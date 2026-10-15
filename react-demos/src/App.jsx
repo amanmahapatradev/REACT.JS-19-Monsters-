@@ -946,6 +946,9 @@ import Calculator from './components/PROJECT/Calculator'
 import ToggleBackgroundColor from './components/PROJECT/ToggleBackgroundColor'
 import HiddenSearchBar from './components/PROJECT/HiddenSearchBar'
 import Testimonials from './components/PROJECT/Testimonials'
+import {accordianData} from './utils/content'
+import Accordion from './components/PROJECT/Accordion'
+import Form from './components/PROJECT/Form'
 
 const App = () => {
   return (
@@ -956,10 +959,15 @@ const App = () => {
       {/* <Calculator /> */}
       {/* <ToggleBackgroundColor /> */}
       {/* <HiddenSearchBar /> */}
-      <Testimonials />
+      {/* <Testimonials /> */}
+      {/* <div className='accordian'>
+        {accordianData.map(({title, content}) => (
+          <Accordion title={title} content={content} />
+        ))}
+      </div> */}
+      <Form />
     </div>
   )
 }
 
 export default App
-
