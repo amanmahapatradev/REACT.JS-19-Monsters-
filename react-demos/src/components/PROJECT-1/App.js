@@ -1,4 +1,13 @@
+import Navigation from "./Navigation/Nav"
+import Products from "./Products/Products";
+import Recommanded from "./Recommended/Recommanded";
+
 function App() {
-    return <h1>Hello world</h1>;
+    return <>
+    <Navigation />
+    <Products />
+    <Recommanded />
+    
+    </>
 }
 export default App;
