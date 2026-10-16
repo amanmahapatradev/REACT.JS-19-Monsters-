@@ -949,6 +949,7 @@ import React from 'react'
 // import {accordianData} from './utils/content'
 // import Accordion from './components/PROJECT/Accordion'
 import Form from './components/PROJECT/Form'
+import ProjectApp from './components/PROJECT/App'
 
 const App = () => {
   return (
@@ -965,7 +966,8 @@ const App = () => {
           <Accordion title={title} content={content} />
         ))}
       </div> */}
-      <Form />
+      {/* <Form /> */}
+      <ProjectApp />
     </div>
   )
 }
