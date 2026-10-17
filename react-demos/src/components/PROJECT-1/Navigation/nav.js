@@ -7,7 +7,7 @@ function Nav() {
     return <nav>
 
         <div className='nav-container'>
-            <input type='texdt' className='search-input' placeholder='Enter your search shoes.' />
+            <input type='text' className='search-input' placeholder='Enter your search shoes.' style={{color:"black"}} />
         </div>
 
         <div className='profile-continer'>
@@ -15,10 +15,10 @@ function Nav() {
                 <FiHeart className="nav-icons" />
             </a>
             <a href='nav-icons'>
-                <FaShoppingCart />
+                <FaShoppingCart className='nav-icons' />
             </a>
             <a href='#'>
-                <AiOutlineUser />
+                <AiOutlineUser className='nav-icons' />
             </a>
         </div>
     </nav>;

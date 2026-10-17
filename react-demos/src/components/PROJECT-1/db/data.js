@@ -2,7 +2,7 @@ import { AiFillStar } from "react-icons/ai";
 
 const data = [
   {
-    img: "https://m.media-amazon.com/images/I/6125yAqqqqL._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Air Monarch IV",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -13,7 +13,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/519MRhRKG8L._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Air Vapormax Plus",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -24,7 +24,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/51+P9uAvb1L._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Waffle One Sneaker",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -35,7 +35,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71oEKkghg-L._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Running Shoe",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -46,7 +46,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/41M54ztS6IL._AC_SY625._SX._UX._SY._UY_.jpg",
+    img: "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Flat Slip On Pumps",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -57,7 +57,7 @@ const data = [
     category: "flats",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71zKuNICJAL._AC_UX625_.jpg",
+    img: "https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Knit Ballet Flat",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -68,7 +68,7 @@ const data = [
     category: "flats",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61V9APfz97L._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Loafer Flats",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -79,7 +79,7 @@ const data = [
     category: "flats",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71VaQ+V6XnL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Zoom Freak",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -90,7 +90,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61-c1t3UXSDL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Men's Sneaker",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -101,7 +101,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/81xXDjojYKS._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "PUMA BLACK-OCE",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -112,7 +112,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71E75yRwCDL._AC_UY575_.jpg",
+    img: "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Pacer Future Sneaker",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -123,7 +123,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71jeoX0rMBL._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1605348532760-6753d2c43329?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Unisex-Adult Super Liga Sneaker",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -134,7 +134,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61TM6Q9dvxL._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Roma Basic Sneaker",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -145,7 +145,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/7128-af7joL._AC_UY575_.jpg",
+    img: "https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Pacer Future Doubleknit",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -156,7 +156,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/81xXDjojYKS._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Fusion Evo Golf Shoe",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -167,7 +167,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/719gdz8lsTS._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Rainbow Chex Skate",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -178,7 +178,7 @@ const data = [
     category: "flats",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71gpFHPltSL._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Low-Top Trainers",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -189,7 +189,7 @@ const data = [
     category: "sandals",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61N4GyWcHPL._AC_UY575_.jpg",
+    img: "https://images.unsplash.com/photo-1528701800487-ba01fea498c0?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Vans Unisex Low-Top",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -200,7 +200,7 @@ const data = [
     category: "sandals",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61bncQ44OdL._AC_UX695_.jpg",
+    img: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Classic Bandana Sneakers",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -211,7 +211,7 @@ const data = [
     category: "sandals",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61-c1t3UXSDL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Chunky High Heel",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -222,7 +222,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71czu7WgGuL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Slip On Stiletto High Heel",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -233,7 +233,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/61men0ojRILL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1581101767113-1677fc2beaa8?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "DREAM PAIRS Court Shoes",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -244,7 +244,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/519MRhRKG8L._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Nike Air Vapormax Plus",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -255,7 +255,7 @@ const data = [
     category: "sneakers",
   },
   {
-    img: "https://m.media-amazon.com/images/I/51PGrq9g6PL._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Low Slip On Chunky Heel",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -266,7 +266,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71h5+xusFlL._AC_UY695_.jpg",
+    img: "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "High Heel Ankle Strap",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -277,7 +277,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/616sHQO644L._AC_UX679_.jpg",
+    img: "https://images.unsplash.com/photo-1579727027525-352607d8dc49?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Chunky High Heel",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -288,7 +288,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/71oEKkghg-L._AC_UX575_.jpg",
+    img: "https://images.unsplash.com/photo-1516478177764-9fe5bd7e9717?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Amore Fashion Stilettos",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
@@ -299,7 +299,7 @@ const data = [
     category: "heels",
   },
   {
-    img: "https://m.media-amazon.com/images/I/41M54ztS6IL._AC_SY625._SX._UX._SY._UY_.jpg",
+    img: "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=600&q=80&fm=jpg",
     title: "Bridal Sandal High Heels",
     star: <AiFillStar className="rating-star" />,
     reviews: "(123 reviews)",
