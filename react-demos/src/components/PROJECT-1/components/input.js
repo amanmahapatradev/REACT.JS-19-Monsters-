@@ -1,4 +1,11 @@
-function input() {
-    return <div>Inpute</div>
+function Input({ handleChange, value, title, name, color }) {
+    return (
+        <label className="sidebar-label-container">
+            <input onChange={handleChange} type="radio" value={value} name={name || "test"} />
+            <span className="checkmark" style={{ backgroundColor: color }}></span>
+            {title || "All"}
+        </label>
+    );
 }
-export default input;
+
+export default Input;

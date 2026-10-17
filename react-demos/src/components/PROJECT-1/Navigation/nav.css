@@ -1,6 +1,6 @@
 nav {
     display: flex;
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid white;
     justify-content: space-around;
     align-items: center;
     padding: 20px;
