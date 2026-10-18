@@ -1,3 +1,11 @@
 {
-    "markdown.updateLinksOnFileMove.enabled": "always"
+    "markdown.updateLinksOnFileMove.enabled": "always",
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.showExecutionMessage": false,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "typescript": "tsx",
+        "javascript": "node"
+    }
 }
