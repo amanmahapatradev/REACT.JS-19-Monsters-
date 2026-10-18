@@ -949,7 +949,7 @@ import React from 'react'
 // import {accordianData} from './utils/content'
 // import Accordion from './components/PROJECT/Accordion'
 import Form from './components/PROJECT/Form'
-import ProjectApp from './components/PROJECT/App'
+import ProjectApp from './components/PROJECT-1/App'
 
 const App = () => {
   return (

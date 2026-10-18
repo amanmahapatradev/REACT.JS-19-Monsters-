@@ -14,4 +14,11 @@ export default defineConfig({
     },
     react(),
   ],
+  optimizeDeps: {
+    rolldownOptions: {
+      moduleTypes: {
+        '.js': 'jsx',
+      },
+    },
+  },
 })

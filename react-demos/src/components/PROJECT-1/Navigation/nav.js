@@ -3,11 +3,18 @@ import {AiOutlineUser} from 'react-icons/ai'
 import {FaShoppingCart} from 'react-icons/fa'
 
 import './Nav.css';
-function Nav() {
+function Nav({ handleInputChange, query }) {
     return <nav>
 
         <div className='nav-container'>
-            <input type='text' className='search-input' placeholder='Enter your search shoes.' style={{color:"black"}} />
+            <input 
+                type='text' 
+                className='search-input' 
+                placeholder='Enter your search shoes.' 
+                style={{color:"black"}} 
+                onChange={handleInputChange}
+                value={query}
+            />
         </div>
 
         <div className='profile-continer'>
