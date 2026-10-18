@@ -27,3 +27,18 @@ function printMessage(message: string): void {
   console.log(`This is my ${message}`)
 }
 printMessage("message");
+
+// Nevern keyword
+
+function throwError(msg:string): never {
+  throw new Error(msg)
+}
+function infiniteLoop(): never {
+  while(true) {}
+}
+
+let x: never;
+function neverReturn(parms:true){
+  while(true) {}
+}
+x = neverReturn();
