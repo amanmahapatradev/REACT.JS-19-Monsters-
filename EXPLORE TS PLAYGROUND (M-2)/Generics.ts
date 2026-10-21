@@ -97,3 +97,33 @@ console.log(redFruits)
 
 // -----------------------------------------------------------
 //  Generic function with two value 
+function reversePair<T, U>(value1: T, value2: U): [T,U]{
+  return [value1, value2]
+}
+const RP = reversePair("hello", 20)
+console.log(RP)
+
+class Box<Z>{
+  private content: Z
+
+  constructor(initialContact : Z) {
+    this.content = initialContact
+  }
+  getContent(): Z {
+    return this.content
+  }
+  setContent(newContent: Z): void {
+    this.content = newContent
+  }
+}
+// For string
+const stringBox = new Box<string>("Hello, TS")
+console.log(stringBox.getContent())
+stringBox.setContent("new Content added")
+console.log(stringBox.getContent());
+
+// for Number 
+const numberBox = new Box<number>(100)
+console.log(numberBox.getContent())
+numberBox.setContent(150)
+console.log(numberBox.getContent()) 
