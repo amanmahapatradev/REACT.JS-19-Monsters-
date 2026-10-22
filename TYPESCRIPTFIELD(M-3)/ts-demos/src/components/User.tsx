@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { FC, ReactNode } from 'react';
 
 const User = ({name,age,isStudent}: { name: string; age: number;  isStudent: boolean}) => {
     return (
@@ -41,4 +41,22 @@ const User2 = ({ children }: UserShape1) => {
         </div>
     )
 }
-export {User2}
+export { User2 }
+
+// Another format for description
+
+type UserShape2 = {
+    name: string
+    age: number
+    isStudent: boolean
+}
+const User3: FC<UserShape2> = ({ name, age, isStudent }) => {
+    return (
+        <div>
+            <h1>{ name }</h1>
+            <h1>{ age }</h1>
+            <h1>{ isStudent }</h1>
+        </div>
+    )
+}
+export { User3 }
