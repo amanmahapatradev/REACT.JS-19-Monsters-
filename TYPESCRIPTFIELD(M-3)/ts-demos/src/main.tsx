@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import MyProvider, { Mycontext } from './components/Mycontext'
+import MyProvider,{ Mycontext } from './components/Mycontext'
 // import App from './App.tsx'
 // import App1 from './App1.tsx'
 // import App3 from './App3.tsx'
@@ -9,7 +9,8 @@ import MyProvider, { Mycontext } from './components/Mycontext'
 // import CounterEg from './CounterEg'
 // import TODO from './TODO'
 // import FORM from './FORM'
-import Context from './Context'
+// import Context from './Context'
+import CounterComp from './CounterComp'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -22,7 +23,8 @@ createRoot(document.getElementById('root')!).render(
     {/* <CounterEg /> */}
     {/* <TODO /> */}
     {/* <FORM /> */}
-    <Context />
+    {/* <Context /> */}
+    <CounterComp />
     </MyProvider>
   </StrictMode>,
 )

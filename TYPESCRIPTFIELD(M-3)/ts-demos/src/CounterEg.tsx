@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import UserProfile from './components/UserProfile'
+import Counter1 from './components/Counter1'
 
 const CounterEg = () => {
     const [count, setCount] = useState<number>(0)
@@ -12,7 +13,8 @@ const CounterEg = () => {
       <div>
           <h1>Counter: {count} </h1>
           <button onClick={increment} style={{ color: 'black' }}>Increment</button>
-          <UserProfile/>
+      <UserProfile />
+      <Counter1 />
     </div>
   )
 }
